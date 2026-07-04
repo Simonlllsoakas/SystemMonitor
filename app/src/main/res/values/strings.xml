@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">System Monitor</string>
+    <string name="title_dashboard">Advanced System Monitor</string>
+    <string name="subtitle_monitor">Comprehensive Environment Monitor</string>
+
+    <string name="card_cpu">CPU Usage</string>
+    <string name="card_ram">Running Memory (RAM)</string>
+    <string name="card_rom">Storage Space (ROM)</string>
+    <string name="card_battery">Current Battery</string>
+    <string name="card_network">Network Environment &amp; Public IP</string>
+    <string name="card_location">Current Detailed Location</string>
+
+    <string name="net_type">Connection Type: %1$s</string>
+    <string name="net_name">Current Network: %1$s</string>
+    <string name="net_ip">IP: %1$s</string>
+    <string name="net_more_report">View detailed IP report: </string>
+
+    <string name="scan_title">App Public Disk Penetration Statistics</string>
+    <string name="scan_running">Penetrating directories deeply...</string>
+    <string name="scan_found">Files found: %1$d | Folders: %2$d</string>
+    <string name="scan_not_started">Storage statistics: Not started</string>
+    <string name="scan_btn_start">Start Penetration</string>
+    <string name="scan_result_tpl">📊 Penetration Completed!\nThere are %1$d environment files and %2$d configuration directories in the application storage!</string>
+
+    <string name="loading">Loading...</string>
+    <string name="charging"> (Charging ⚡)</string>
+</resources>

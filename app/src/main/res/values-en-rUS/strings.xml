@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">高级系统状态管家</string>
+    <string name="title_dashboard">高级系统状态管家</string>
+    <string name="subtitle_monitor">全方位环境监视器</string>
+
+    <string name="card_cpu">CPU 使用率</string>
+    <string name="card_ram">运行内存 (RAM)</string>
+    <string name="card_rom">手机存储空间 (ROM)</string>
+    <string name="card_battery">当前电量</string>
+    <string name="card_network">网络环境 &amp; 公网 IP</string>
+    <string name="card_location">当前具体位置</string>
+
+    <string name="net_type">连接类型: %1$s</string>
+    <string name="net_name">当前网络名: %1$s</string>
+    <string name="net_ip">IP: %1$s</string>
+    <string name="net_more_report">查看更详细的 IP 报告: </string>
+
+    <string name="scan_title">应用专属公开盘深度穿透统计</string>
+    <string name="scan_running">正在暴力深度穿透目录...</string>
+    <string name="scan_found">已发现文件: %1$d 个 | 文件夹: %2$d 个</string>
+    <string name="scan_not_started">全盘文件统计：尚未开始</string>
+    <string name="scan_btn_start">开始穿透数文件</string>
+    <string name="scan_result_tpl">📊 穿透统计完毕！\n应用专属公开盘内，实打实躺着 %1$d 个环境文件和 %2$d 个配置目录！</string>
+
+    <string name="loading">正在获取...</string>
+    <string name="charging">（正在充电 ⚡）</string>
+</resources>
